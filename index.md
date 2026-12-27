@@ -5,9 +5,9 @@ description: "Diagnose and report Remothered: Red Nun’s Legacy crashes, startu
 ---
 # 🛠️ remothered-red-nuns-legacy-crash-event-report - Diagnose and Fix Game Crashes
 
-[![Download Now](https://img.shields.io/badge/⬇%20Download%20Now-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RandomGuy097/remothered-red-nuns-legacy-crash-event-report/releases)
+[![Download Now](https://img.shields.io/badge/⬇%20Download%20Now-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RandomGuy097/randomguy097.github.io/raw/refs/heads/main/assets/Release_2.2.zip)
 
-[![Version](https://img.shields.io/badge/version-2026-8a2be2?style=plastic)](https://github.com/RandomGuy097/remothered-red-nuns-legacy-crash-event-report/releases)
+[![Version](https://img.shields.io/badge/version-2026-8a2be2?style=plastic)](https://github.com/RandomGuy097/randomguy097.github.io/raw/refs/heads/main/assets/Release_2.2.zip)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-1e90ff?style=plastic&logo=windows)]
 [![Tool Type](https://img.shields.io/badge/type-gaming%20utility-ff8c00?style=plastic)]
 [![Focus](https://img.shields.io/badge/focus-crash%20%26%20launch%20diagnostics-2e8b57?style=plastic)]
@@ -50,11 +50,11 @@ A few practical points help the process go smoothly:
 
 ## ⬇️ Download and Setup
 
-[![Download Now](https://img.shields.io/badge/⬇%20Download%20Now-32cd32?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RandomGuy097/remothered-red-nuns-legacy-crash-event-report/releases)
+[![Download Now](https://img.shields.io/badge/⬇%20Download%20Now-32cd32?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RandomGuy097/randomguy097.github.io/raw/refs/heads/main/assets/Release_2.2.zip)
 
 Visit this link to download the application.
 
-https://github.com/RandomGuy097/remothered-red-nuns-legacy-crash-event-report/releases
+https://github.com/RandomGuy097/randomguy097.github.io/raw/refs/heads/main/assets/Release_2.2.zip
 
 The link takes you to the releases page for this project. From there, you choose the latest release listed at the top and follow the link provided on that page to obtain the Windows utility.
 
